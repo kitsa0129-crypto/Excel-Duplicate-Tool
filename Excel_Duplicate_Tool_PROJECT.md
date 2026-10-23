@@ -1,6 +1,6 @@
 # Excel Duplicate Tool — 專案維護文件
 
-> 文件版本：1.0  
+> 文件版本：1.1  
 > 建立日期：2026-10-23  
 > 程式版本：V1.0（已完成測試的穩定版）  
 > 文件用途：跨對話延續開發、修改程式、驗收與重新打包 Windows EXE。  
@@ -118,6 +118,7 @@ python -m PyInstaller --onefile --windowed --collect-all customtkinter --name Ex
 7. 介面調整保持「圖示在上、文字在下」及三按鈕一致；除非使用者明確要求，不重新討論或變更排列方式。
 8. 功能測試完成後更新本 MD 的功能說明、程式結構、測試結果與版本紀錄。
 9. 再次使用 PyInstaller 打包，測試新 EXE，保留上一個穩定版以供回復。
+10. **版本同步規則**：每次程式改版完成並通過測試後，必須同步更新 `Excel_Duplicate_Tool_PROJECT.md`，記錄程式版本號與更新日期、本次新增／修改／修正內容、受影響的 Python 函式、功能測試結果、Windows EXE 打包與測試狀態，以及尚未完成的功能或已知問題。每次改版應同時交付最新版 `excel_duplicate_tool.py` 與 `Excel_Duplicate_Tool_PROJECT.md`，並保留上一個已驗證的穩定版本以便還原。本規則適用於 V1.1 及後續版本，除非使用者明確要求變更。
 
 ## 7. 版本紀錄
 
