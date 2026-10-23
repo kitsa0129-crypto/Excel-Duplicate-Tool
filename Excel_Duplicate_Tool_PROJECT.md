@@ -1,6 +1,6 @@
 # Excel Duplicate Tool — 專案維護文件
 
-> 文件版本：1.1  
+> 文件版本：1.2  
 > 建立日期：2026-10-23  
 > 程式版本：V1.0（已完成測試的穩定版）  
 > 文件用途：跨對話延續開發、修改程式、驗收與重新打包 Windows EXE。  
@@ -136,8 +136,24 @@ python -m PyInstaller --onefile --windowed --collect-all customtkinter --name Ex
 
 ## 9. 下次繼續開發時提供的資料
 
-**必要：** 最新 `excel_duplicate_tool.py`。  
+**必要：** 先從 GitHub `main` 分支讀取最新 `excel_duplicate_tool.py`，並確認與 MD 版本紀錄一致。  
 **建議：** 本 `Excel_Duplicate_Tool_PROJECT.md`、新功能需求描述，以及必要的去識別化測試 Excel。  
 **不必每次提供：** 舊 EXE，除非要調查僅在 EXE 發生的問題。
 
 > 維護原則：MD 是規格與進度記錄；`.py` 是實際可修改的程式來源。兩者搭配，才能可靠地延續開發。
+
+## 10. GitHub 儲存庫與同步流程
+
+- GitHub 帳號：`kitsa0129-crypto`。
+- 私人儲存庫：`kitsa0129-crypto/Excel-Duplicate-Tool`。
+- 儲存庫網址：<https://github.com/kitsa0129-crypto/Excel-Duplicate-Tool>。
+- 預設分支：`main`。
+- 主要程式路徑：`excel_duplicate_tool.py`。
+- 維護文件路徑：`Excel_Duplicate_Tool_PROJECT.md`。
+- **主要版本來源**：以 GitHub `main` 分支上已確認的檔案為準；ChatGPT 專案附件與個人電腦副本可能不是最新版。
+- **每次開始開發**：先讀取 GitHub 上最新 `.md` 與 `.py`，確認程式版本、既有規則及上次進度，再決定修改範圍。
+- **每次改版完成**：先進行功能測試；通過後同步更新 Python 原始碼與本 MD，寫明版本、變更項目、受影響函式、測試結果、EXE 打包狀態與待辦事項，並提交 GitHub。若尚未測試或尚未打包，必須明確標示，不得寫成已完成。
+- **版本還原**：利用 GitHub Commit 歷史查找舊版；重大修改前建議保留穩定版本的標籤或備份。不要直接覆寫未知版本或刪除歷史紀錄。
+- **安全原則**：儲存庫維持 Private；不得提交密碼、API 金鑰、連線憑證、真實客戶資料、含敏感資訊的測試 Excel，或不必要的打包產物。
+- **權限與限制**：GitHub 連線授權可用時，ChatGPT 可依實際工具權限讀取及提交檔案；但 GitHub 更新不會自動同步覆蓋 ChatGPT 專案首頁附件，也不代表使用者本機檔案或 EXE 已同步更新。
+- **建議提交方式**：功能程式修改與對應文件更新盡量一起提交，提交訊息清楚描述改版目的；文件單獨修訂則可獨立提交。
